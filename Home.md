@@ -1,1 +1,3 @@
-Welcome to the mse-softweng-solid wiki!
+* Single Responsibility Principle
+* Open Closed Principle
+* Liskov Substitution Principle
