@@ -37,7 +37,8 @@ public class MotorCar implements Car {
 }
 ```
 
-Now let's say we also have electric vehicles, which are also based on `Car`.
+Now let's say we also have electric vehicles, which are also based on `Car`. Because the EV doesn't have an engine, it doesn't fullfil the contract of Car in the method `turnOnEngine()`.
+
 ```java
 public class ElectricCar implements Car {
 	 
