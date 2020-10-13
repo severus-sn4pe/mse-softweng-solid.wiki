@@ -31,7 +31,7 @@ class Customer
 ```
 
 
-### The solution
+### The Solution
 The following snippet shows a better version of the Customer from above. By using a base class with the default implementation of a regular Customer and an extension `ExistingCustomer`, we can override the behaviour of `Add()` if needed.
 
 If we want to add another Customer Type (like `AnotherCustomer`), we can simply create another Subclass. The existing code requires no changes and keeps working as before.
