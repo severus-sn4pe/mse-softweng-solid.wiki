@@ -87,4 +87,4 @@ public class EReader implements IProduct {
 }
 ```
 
-The OCP cannot always be fully achieved, but even partial OCP compliance can make dramatic improvements in the structure of an application. It is always better if changes do not propagate into existing code that already works. **If you don't have to change working code, you are less likely to break it. **
+The OCP cannot always be fully achieved, but even partial OCP compliance can make dramatic improvements in the structure of an application. It is always better if changes do not propagate into existing code that already works. **If you don't have to change working code, you are less likely to break it.**
