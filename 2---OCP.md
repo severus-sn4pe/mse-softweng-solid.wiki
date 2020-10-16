@@ -74,7 +74,7 @@ public class PaperBook implements IProduct {
 	}
 }
 
-// let's add another customer type:
+// let's add another product:
 public class EReader implements IProduct {
 	public String name;
 	public double storageCapacityInGB;
