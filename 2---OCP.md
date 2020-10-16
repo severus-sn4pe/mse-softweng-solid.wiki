@@ -33,7 +33,7 @@ public class ProductDetailsPrinter {
 
 
 ### The Solution
-The following snippet shows a better version of the `ProductDetailsPrinter` from above. By defining a method `GetDetails()` in the IProduct interface we force each concret product to create the details string by itself.
+The following snippet shows a better version of the `ProductDetailsPrinter` from above. By defining a method `GetDetails()` in the `IProduct` interface we force each concret product to create the details string by itself.
 
 If we want to add another product type, we can simply create another class which implements the interface `IProduct` (-> open for extension).  The existing code requires no changes and keeps working as before (-> closed for manipulation).
 
